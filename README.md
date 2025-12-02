@@ -1,4 +1,4 @@
 Grupo composto por:
 
-Carlos Eduardo Hayashi
+Carlos Eduardo Hayashi <br>
 Vinicius Oliveira Piccazzio
